@@ -38,7 +38,7 @@ export const IntroPages: React.FC<IntroPagesProps> = ({
         <div className="min-h-screen bg-blue-800 flex items-center justify-center p-4" dir="rtl">
           <div className="text-center max-w-4xl mx-auto animate-fade-in">
             <h1 className="text-white text-4xl md:text-6xl lg:text-7xl font-extrabold mb-12 drop-shadow-2xl leading-tight px-4">
-              תקשיב טוב טוב בחור צעיר אנחנו צריכים אותך למשימה
+              תקשיבו טוב טוב אנחנו צריכים אתכם למשימה חשובה
             </h1>
             <button
               onClick={onNext}
@@ -76,7 +76,7 @@ export const IntroPages: React.FC<IntroPagesProps> = ({
               onClick={onNext}
               className="bg-gradient-to-r from-purple-500 to-pink-500 text-white hover:from-purple-600 hover:to-pink-600 font-bold text-xl md:text-2xl lg:text-3xl px-8 md:px-12 py-4 md:py-6 rounded-full shadow-2xl transition-all duration-300 hover:scale-110 animate-pulse leading-tight max-w-3xl"
             >
-              אני מוכן להתחיל את מסע הפרסום האגרסיבי ביותר שנראה אי פעם
+              אנחנו מוכנים להתחיל את מסע הפרסום האגרסיבי ביותר שנראה אי פעם
             </button>
           </div>
         </div>
