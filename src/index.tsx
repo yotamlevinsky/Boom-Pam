@@ -1,0 +1,1 @@
+export { default as BoomPamGame } from './BoomPamGame';
